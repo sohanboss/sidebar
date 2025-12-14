@@ -1,0 +1,57 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+ol,ul{list-style: none;}
+
+a{ text-decoration: none;}
+
+.container{
+  width: 1170px;
+  margin: auto;
+}
+.row{
+  display: flex;
+flex-wrap: wrap;}
+
+nav{
+  margin: 15px 0;
+  border-bottom: 1px solid #ccc;}
+
+.sidebar{
+  position: fixed;
+  z-index: 999;
+  background-color: rgba(0, 0, 0, 0.35);
+  inset: 0;
+   opacity: 0;
+  visibility: hidden;
+  transition: all 0.2s;
+}
+
+.sidebar.show{
+  opacity: 1;
+  visibility: visible;
+}
+
+.sidebarCnt{
+  max-width: 350px;
+  background-color: white;
+  height: 100%;
+  padding: 20px;
+  position: relative;
+  transform: translateX(-100%);
+  transition: all 0.3s;
+}
+
+.sidebar.show .sidebarCnt{
+  transform: translateX(0%);
+  
+}
+.sidebarCnt button {
+  background-color: transparent;
+  border: none;
+  font-size: 20px;
+  position: absolute;
+  right: 15px;
+  top: 10px;
+}
